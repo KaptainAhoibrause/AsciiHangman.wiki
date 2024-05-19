@@ -1,1 +1,1 @@
-The ASCII-Hangman Game
+The ASCII-Hangman Game, a small but cool project
