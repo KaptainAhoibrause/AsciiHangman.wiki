@@ -1,9 +1,24 @@
 # Add new words
 
-## Now
+## Basic syntax
 
-For now, you have to change the word-list directly in the main.py file. It's found straight on top of the file.
+For this you need to understand .json-files a bit.
 
-## Plans for the future
+```
+{
+  "language": [
+    "word1", 
+    "word2", 
+    "word3"
+  ],
+  "language2": [
+    "word"
+  ]
+}
+```
+This is what a .json-file looks like. It has a Object(Key) called "language" that defines that contains a list( [...] ) with the words.
 
-My plan is to make a .json file and a function to insert files way easier and store them.
+## Editing
+To edit the words in a language object, simply change the word and don't forget about the "".
+If you want to add a new word, choose the language the word should be in. Then just begin a new line with a comma in the list and add your new word, also with "".
+Adding Languages is just one level deeper, you need to put a new Object(Key) also with comma, "" and you need to put a list there, not just a single word.
